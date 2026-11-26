@@ -43,3 +43,8 @@ A field mapped to an empty string is not sent; `phone` mapped to an empty string
 ## Kirtan and langar page (`/kirtan/`)
 
 `kirtan/index.html` is the invitation to the kirtan and langar at Gurudwara Nanak Piao Sahib, Delhi (Sunday 6 December 2026, kirtan 11:30 am to 1:30 pm, langar from 1:30 pm), built from the same export with `tools/kirtan-patch.json` from `tools/make_kirtan_patch.py`: Ik Onkar (traced from GNU FreeSerif, see `tools/patchlib.py`) in place of the Ganesh invocation, the gurudwara with the invitation beneath it, a kirtan card and a langar card, the venue, no RSVP, and a countdown to 11:30 am on the day with the photo button pointing at the `kirtan` sub-folder of the shared Drive folder (its wall is at `/kirtan/wall/`). `tools/kirtan-pictures.py` prepares the pictures in `assets/kirtan/` from the generated artwork. `kirtan/music.mp3` is Ik Onkar from Rang De Basanti (trimmed, faded, level-matched to the wedding page's music), looped from the moment the envelope opens.
+
+## Kirtan & langar card for guests who are not wedding guests
+
+`tools/kirtan-card.py kirtan/card` renders the kirtan and langar invitation as a long image (`kirtan/card/kirtan-langar-invite.jpg`, 1080 px wide), a PDF with one screen per page (`kirtan/card/kirtan-langar-invite.pdf`) and the six screens as separate pictures (`kirtan/card/screens/`), in the look of the /kirtan page and with no mention of the wedding, for people invited to the gurudwara only. The last screen carries a QR code to the gurudwara on Google Maps. It uses the fonts embedded in `tools/wall-fonts.css`, so it renders the same everywhere.
+

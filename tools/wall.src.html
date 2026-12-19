@@ -58,6 +58,7 @@ __FONTS__
     .names{font-size:11vmin}
   }
   @media (prefers-reduced-motion:reduce){ .tile .box{transition:none} }
+  __PLAIN_CSS__
 </style>
 </head>
 <body class="empty-state">
@@ -66,18 +67,22 @@ __FONTS__
 <div class="empty show" id="empty">
   <div class="big">Nitya &amp; Anuj</div>
   <div class="line" id="emptyLine">The first photos from the celebrations will appear here.</div>
+  <!--qr-->
   __QR_SVG__
   <div class="line" style="font-size:3vmin">Scan to add your photos and videos</div>
+  <!--/qr-->
 </div>
 <footer>
   <div>
     <div class="names">Nitya &amp; Anuj</div>
     <div class="count" id="count">Waiting for the first photo</div>
   </div>
+  <!--qr-->
   <div class="scan">
     __QR_SVG__
     <p>Scan to add your photos and videos<small>They appear on this wall within a minute.</small></p>
   </div>
+  <!--/qr-->
 </footer>
 <div class="hint" id="hint">Press F or click for full screen</div>
 
